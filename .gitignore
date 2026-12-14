@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables & private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+coverage/
+
+# Uploaded files (keep directory with .gitkeep)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Temporary & OS files
+tmp/
+temp/
+*.tmp
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

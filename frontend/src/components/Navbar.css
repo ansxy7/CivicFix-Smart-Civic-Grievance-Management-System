@@ -1,0 +1,124 @@
+.public-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.public-navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  gap: 1.5rem;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--color-navy-900);
+  letter-spacing: -0.02em;
+}
+
+.brand-mark__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--color-navy-900), var(--color-primary));
+  color: #ffffff;
+}
+
+.brand-mark__text span {
+  color: var(--color-primary);
+}
+
+.public-navbar__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-navy-900);
+  cursor: pointer;
+}
+
+.public-navbar__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 1.5rem;
+}
+
+.public-navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  margin-inline-start: 1.5rem;
+}
+
+.public-navbar__links a {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  transition: color 0.15s ease;
+}
+
+.public-navbar__links a:hover {
+  color: var(--color-primary);
+}
+
+.public-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .public-navbar__toggle {
+    display: inline-flex;
+  }
+
+  .public-navbar__nav {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1.25rem;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+  }
+
+  .public-navbar__nav.is-open {
+    display: flex;
+  }
+
+  .public-navbar__links {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-inline-start: 0;
+    gap: 0.85rem;
+  }
+
+  .public-navbar__actions {
+    flex-direction: column;
+    align-items: stretch;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--color-border);
+  }
+}
